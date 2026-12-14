@@ -1,24 +1,43 @@
-<h1 align="center">👩‍💻 Sobre mim | About Me</h1>
+# 👩🏻‍💻 Sobre mim | About Me
 
-###
+Olá! Sou Melyssa Aguiar, estudante de **Sistemas para Internet no Senac**, com interesse em desenvolvimento de software e tecnologia.
 
-<p align="center">Olá! Meu nome é Melyssa, tenho 21 anos e sou estudante de Sistemas para internet no Senac. Estou atualmente focada em desenvolvimento Front-end, utilizando tecnologias como HTML, CSS e JavaScript.<br><br>Tenho como objetivo me tornar uma desenvolvedora Full Stack, por isso estou me aprofundando também em Java para expandir meus conhecimentos no desenvolvimento Back-end.<br><br>Estou em constante aprendizado e busco evoluir tanto tecnicamente quanto profissionalmente, contribuindo com projetos que me desafiem e me ajudem a crescer na área da tecnologia.<br><br>🇺🇸 English<br><br>Hello! My name is Melyssa, I am 20 years old and currently studying Information Systems at Senac. I’m focused on Front-end development, working with technologies such as HTML, CSS, and JavaScript.<br><br>My goal is to become a Full Stack Developer, and for that reason, I’m also studying Java to expand my skills in Back-end development.<br><br>I’m constantly learning and aiming to grow both technically and professionally by contributing to projects that challenge me and support my development in the tech industry.</p>
+Atualmente, direciono meus estudos para o desenvolvimento Front-end, explorando HTML, CSS e JavaScript. Também estou desenvolvendo meus conhecimentos em Python, lógica de programação e banco de dados.
 
-###
+Tenho como objetivo me tornar uma **Desenvolvedora Full Stack**, aprofundando meus conhecimentos em diferentes áreas do desenvolvimento e buscando construir soluções funcionais e bem estruturadas.
 
-<br clear="both">
+Valorizo o aprendizado contínuo, a criatividade e a prática como ferramentas para meu crescimento profissional.
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-</div>
+---
 
-###
+##  Tecnologias e ferramentas
 
+**Front-end**
 
-###
+HTML5 · CSS3 · JavaScript
+
+**Programação**
+
+Python
+
+**Design e ferramentas**
+
+Figma · Git · GitHub · Visual Studio Code
+
+---
+
+##  About Me
+
+Hi! I'm Melyssa Aguiar, a Systems for Internet student at Senac, interested in software development and technology.
+
+I'm currently focused on Front-end development, exploring HTML, CSS and JavaScript. I'm also developing my knowledge of Python, programming logic and databases.
+
+My goal is to become a **Full Stack Developer**, continuously expanding my technical knowledge and building well-structured digital solutions.
+
+I value continuous learning, creativity and hands-on experience as essential parts of my professional growth.
+
+---
+
+### Let's connect!
+
+[GitHub](https://github.com/assylemw)
